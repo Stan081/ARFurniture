@@ -9,12 +9,31 @@ import SwiftUI
 
 @main
 struct ARFurnitureApp: App {
-    let persistenceController = PersistenceController.shared
+    // 1️⃣ Create a single shared instance here
+    @StateObject private var modelStore = ModelStore()
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
-                .environment(\.managedObjectContext, persistenceController.container.viewContext)
+            // 2️⃣ Inject it once at the top level
+            MainTabView()
+                .environmentObject(modelStore)
         }
     }
 }
+
+struct MainTabView: View {
+    var body: some View {
+        TabView {
+            GenerateTabView()
+                .tabItem {
+                    Label("Generate", systemImage: "cube.transparent")
+                }
+
+            PlaceTabView()
+                .tabItem {
+                    Label("Place", systemImage: "arkit")
+                }
+        }
+    }
+}
+

@@ -1,0 +1,12 @@
+{
+  "" : {
+    "dependencies" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Index.noindex/Build/Intermediates.noindex/ARFurniture.build/Debug-xrsimulator/ARFurnitureTests.build/Objects-normal/x86_64/ARFurnitureTests-master.d",
+    "diagnostics" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Index.noindex/Build/Intermediates.noindex/ARFurniture.build/Debug-xrsimulator/ARFurnitureTests.build/Objects-normal/x86_64/ARFurnitureTests-master.dia",
+    "emit-module-dependencies" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Index.noindex/Build/Intermediates.noindex/ARFurniture.build/Debug-xrsimulator/ARFurnitureTests.build/Objects-normal/x86_64/ARFurnitureTests-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Index.noindex/Build/Intermediates.noindex/ARFurniture.build/Debug-xrsimulator/ARFurnitureTests.build/Objects-normal/x86_64/ARFurnitureTests-master-emit-module.dia",
+    "swift-dependencies" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Index.noindex/Build/Intermediates.noindex/ARFurniture.build/Debug-xrsimulator/ARFurnitureTests.build/Objects-normal/x86_64/ARFurnitureTests-master.swiftdeps"
+  },
+  "/Users/stan/Documents/LEAT_Projects/ARFurniture/ARFurnitureTests/ARFurnitureTests.swift" : {
+
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "" : {
+    "diagnostics" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/ARFurniture-master.dia",
+    "emit-module-dependencies" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/ARFurniture-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/ARFurniture-master-emit-module.dia",
+    "swift-dependencies" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/ARFurniture-master.swiftdeps"
+  },
+  "/Users/stan/Documents/LEAT_Projects/ARFurniture/ARFurniture/ARFurnitureApp.swift" : {
+    "const-values" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/ARFurnitureApp.swiftconstvalues",
+    "dependencies" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/ARFurnitureApp.d",
+    "diagnostics" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/ARFurnitureApp.dia",
+    "index-unit-output-path" : "/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/ARFurnitureApp.o",
+    "llvm-bc" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/ARFurnitureApp.bc",
+    "object" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/ARFurnitureApp.o",
+    "swift-dependencies" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/ARFurnitureApp.swiftdeps",
+    "swiftmodule" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/ARFurnitureApp~partial.swiftmodule"
+  },
+  "/Users/stan/Documents/LEAT_Projects/ARFurniture/ARFurniture/ContentView.swift" : {
+    "const-values" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/ContentView.d",
+    "diagnostics" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/ContentView.dia",
+    "index-unit-output-path" : "/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/ContentView.o",
+    "llvm-bc" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/ContentView.bc",
+    "object" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/ContentView.o",
+    "swift-dependencies" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/ContentView~partial.swiftmodule"
+  },
+  "/Users/stan/Documents/LEAT_Projects/ARFurniture/ARFurniture/Persistence.swift" : {
+    "const-values" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/Persistence.swiftconstvalues",
+    "dependencies" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/Persistence.d",
+    "diagnostics" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/Persistence.dia",
+    "index-unit-output-path" : "/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/Persistence.o",
+    "llvm-bc" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/Persistence.bc",
+    "object" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/Persistence.o",
+    "swift-dependencies" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/Persistence.swiftdeps",
+    "swiftmodule" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/Persistence~partial.swiftmodule"
+  },
+  "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/DerivedSources/CoreDataGenerated/ARFurniture/ARFurniture+CoreDataModel.swift" : {
+    "const-values" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/ARFurniture+CoreDataModel.swiftconstvalues",
+    "dependencies" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/ARFurniture+CoreDataModel.d",
+    "diagnostics" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/ARFurniture+CoreDataModel.dia",
+    "index-unit-output-path" : "/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/ARFurniture+CoreDataModel.o",
+    "llvm-bc" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/ARFurniture+CoreDataModel.bc",
+    "object" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/ARFurniture+CoreDataModel.o",
+    "swift-dependencies" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/ARFurniture+CoreDataModel.swiftdeps",
+    "swiftmodule" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/ARFurniture+CoreDataModel~partial.swiftmodule"
+  },
+  "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/DerivedSources/CoreDataGenerated/ARFurniture/Item+CoreDataClass.swift" : {
+    "const-values" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/Item+CoreDataClass.swiftconstvalues",
+    "dependencies" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/Item+CoreDataClass.d",
+    "diagnostics" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/Item+CoreDataClass.dia",
+    "index-unit-output-path" : "/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/Item+CoreDataClass.o",
+    "llvm-bc" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/Item+CoreDataClass.bc",
+    "object" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/Item+CoreDataClass.o",
+    "swift-dependencies" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/Item+CoreDataClass.swiftdeps",
+    "swiftmodule" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/Item+CoreDataClass~partial.swiftmodule"
+  },
+  "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/DerivedSources/CoreDataGenerated/ARFurniture/Item+CoreDataProperties.swift" : {
+    "const-values" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/Item+CoreDataProperties.swiftconstvalues",
+    "dependencies" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/Item+CoreDataProperties.d",
+    "diagnostics" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/Item+CoreDataProperties.dia",
+    "index-unit-output-path" : "/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/Item+CoreDataProperties.o",
+    "llvm-bc" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/Item+CoreDataProperties.bc",
+    "object" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/Item+CoreDataProperties.o",
+    "swift-dependencies" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/Item+CoreDataProperties.swiftdeps",
+    "swiftmodule" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/Item+CoreDataProperties~partial.swiftmodule"
+  },
+  "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/stan/Documents/LEAT_Projects/ARFurniture/DerivedData/ARFurniture/Build/Intermediates.noindex/ARFurniture.build/Debug-iphonesimulator/ARFurniture.build/Objects-normal/x86_64/GeneratedAssetSymbols~partial.swiftmodule"
+  }
+}

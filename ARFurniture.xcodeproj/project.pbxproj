@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		F6FD35B42E568BDB007B092C /* ARKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F6FD35B32E568BDB007B092C /* ARKit.framework */; };
+		F6FD35B62E568BE4007B092C /* RealityKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F6FD35B52E568BE4007B092C /* RealityKit.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		F6FD35912E568397007B092C /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,11 +32,26 @@
 		F6FD357A2E568394007B092C /* ARFurniture.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ARFurniture.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		F6FD35902E568397007B092C /* ARFurnitureTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ARFurnitureTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		F6FD359A2E568397007B092C /* ARFurnitureUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ARFurnitureUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F6FD35B32E568BDB007B092C /* ARKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ARKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/ARKit.framework; sourceTree = DEVELOPER_DIR; };
+		F6FD35B52E568BE4007B092C /* RealityKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = RealityKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/RealityKit.framework; sourceTree = DEVELOPER_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		F6EC82062E59098600D532AF /* Exceptions for "ARFurniture" folder in "ARFurniture" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = F6FD35792E568394007B092C /* ARFurniture */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		F6FD357C2E568394007B092C /* ARFurniture */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F6EC82062E59098600D532AF /* Exceptions for "ARFurniture" folder in "ARFurniture" target */,
+			);
 			path = ARFurniture;
 			sourceTree = "<group>";
 		};
@@ -52,6 +72,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F6FD35B62E568BE4007B092C /* RealityKit.framework in Frameworks */,
+				F6FD35B42E568BDB007B092C /* ARKit.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +100,7 @@
 				F6FD357C2E568394007B092C /* ARFurniture */,
 				F6FD35932E568397007B092C /* ARFurnitureTests */,
 				F6FD359D2E568397007B092C /* ARFurnitureUITests */,
+				F6FD35B22E568BDB007B092C /* Frameworks */,
 				F6FD357B2E568394007B092C /* Products */,
 			);
 			sourceTree = "<group>";
@@ -90,6 +113,15 @@
 				F6FD359A2E568397007B092C /* ARFurnitureUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		F6FD35B22E568BDB007B092C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F6FD35B52E568BE4007B092C /* RealityKit.framework */,
+				F6FD35B32E568BDB007B092C /* ARKit.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -396,6 +428,7 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ARFurniture/Info.plist;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -414,7 +447,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = Lea.ARFurniture;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
@@ -435,6 +468,7 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ARFurniture/Info.plist;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -453,7 +487,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = Lea.ARFurniture;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
