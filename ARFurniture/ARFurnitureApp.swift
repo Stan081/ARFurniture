@@ -24,7 +24,7 @@ struct ARFurnitureApp: App {
 struct MainTabView: View {
     var body: some View {
         TabView {
-            GenerateTabView()
+            ModelLibraryView()
                 .tabItem {
                     Label("Generate", systemImage: "cube.transparent")
                 }

@@ -10,7 +10,7 @@ enum PlacementModelLoader {
 
         if #available(iOS 17.0, *) {
             // Swift 6-safe async initializer
-            let entity = try await Entity(contentsOf: url)
+            let entity = try await ModelEntity(contentsOf: url)
             return AnyPlaceableEntity(entity)
         } else {
             // Fallback for older OS versions using Combine
@@ -21,7 +21,7 @@ enum PlacementModelLoader {
     private static func loadViaCombine(url: URL) async throws -> PlaceableModel {
         try await withCheckedThrowingContinuation { continuation in
             var cancellable: AnyCancellable?
-            cancellable = Entity.loadAsync(contentsOf: url)
+            cancellable = ModelEntity.loadAsync(contentsOf: url)
                 .sink(
                     receiveCompletion: { completion in
                         if case let .failure(error) = completion {
@@ -31,7 +31,7 @@ enum PlacementModelLoader {
                         cancellable = nil
                     },
                     receiveValue: { entity in
-                        continuation.resume(returning: AnyPlaceableEntity(entity))
+                        continuation.resume(returning: AnyPlaceableEntity(entity as! ModelEntity))
                         cancellable?.cancel()
                         cancellable = nil
                     }

@@ -1,81 +1,84 @@
-//
-//  GenerateTabView.swift
-//  ARFurniture
-//
-//  Created by Stanley Egbe on 22/08/2025.
-//
 import SwiftUI
+import RealityKit
+import UniformTypeIdentifiers
 
 struct GenerateTabView: View {
-    @EnvironmentObject var modelStore: ModelStore
-    @State private var isGenerating = false
-    
+    @State private var ocError: String?
+    @State private var session: ObjectCaptureSession?
+    @State private var isShowingFileImporter = false
+
+    // ✅ FIX: Construct the array of content types safely
+    private var allowedFileTypes: [UTType] {
+        // Start with known types and add failable ones, then remove any nils.
+        return [.usdz, UTType("com.pixar.universal-scene-description-mobile")].compactMap { $0 }
+    }
+
     var body: some View {
-        NavigationView {
-            VStack(spacing: 20) {
-                Button {
-                    isGenerating = true
-                    DispatchQueue.main.asyncAfter(deadline: .now() + 1.2) {
-                        let placeholderThumb = UIImage(systemName: "cube.fill")?
-                            .withTintColor(.systemBlue, renderingMode: .alwaysOriginal)
-                        modelStore.addModel(
-                            name: "Model \(modelStore.models.count + 1)",
-                            thumbnail: placeholderThumb
-                        )
-                        isGenerating = false
-                    }
-                } label: {
-                    Text("Capture & Generate Model")
-                        .font(.headline)
-                        .padding()
-                        .frame(maxWidth: .infinity)
-                        .background(Color.blue)
-                        .foregroundColor(.white)
-                        .cornerRadius(12)
-                }
-                
-                if isGenerating {
-                    ProgressView("Generating Model…")
-                }
-                
-                if modelStore.models.isEmpty {
-                    VStack(spacing: 12) {
-                        Image(systemName: "cube.transparent")
-                            .resizable()
-                            .scaledToFit()
-                            .frame(width: 80, height: 80)
-                            .foregroundColor(.gray)
-                        Text("No models yet.")
+        VStack {
+            if let err = ocError {
+                if err.contains("not supported on this device") {
+                    VStack(spacing: 20) {
+                        Image(systemName: "exclamationmark.triangle.fill")
+                            .font(.system(size: 50))
+                            .foregroundColor(.orange)
+                        
+                        Text(err)
                             .font(.headline)
-                            .foregroundColor(.secondary)
-                        Text("Tap the button above to create your first model.")
-                            .font(.subheadline)
                             .multilineTextAlignment(.center)
-                            .foregroundColor(.secondary)
-                    }
-                    .padding(.top, 40)
-                } else {
-                    List {
-                        ForEach(modelStore.models) { model in
-                            HStack {
-                                if let thumb = model.thumbnail {
-                                    Image(uiImage: thumb)
-                                        .resizable()
-                                        .frame(width: 50, height: 50)
-                                        .cornerRadius(8)
-                                } else {
-                                    Color.gray.frame(width: 50, height: 50)
-                                        .cornerRadius(8)
-                                }
-                                Text(model.name)
-                            }
+                            .padding(.horizontal)
+                        
+                        Button(action: {
+                            isShowingFileImporter = true
+                        }) {
+                            Label("Import from Device", systemImage: "square.and.arrow.down")
                         }
-                        .onDelete(perform: modelStore.deleteModel)
+                        .buttonStyle(.borderedProminent)
+                        .padding()
                     }
+                } else {
+                    Text(err)
+                        .foregroundColor(.red)
+                        .multilineTextAlignment(.center)
+                        .padding()
                 }
+            } else if let session = session {
+                ObjectCaptureView(session: session)
+                    .frame(height: 300)
+                    .cornerRadius(12)
+                    .padding()
+            } else {
+                ProgressView("Checking device compatibility…")
+                    .padding()
             }
-            .padding()
-            .navigationTitle("Generate")
+        }
+        .onAppear(perform: setupObjectCapture)
+        .navigationTitle("Generate")
+        .fileImporter(
+            isPresented: $isShowingFileImporter,
+            // ✅ Use the corrected array here
+            allowedContentTypes: allowedFileTypes,
+            allowsMultipleSelection: false
+        ) { result in
+            switch result {
+            case .success(let urls):
+                guard let selectedFileURL = urls.first else { return }
+                print("Selected file URL: \(selectedFileURL)")
+                // TODO: Add your logic here to load and process the imported model
+            case .failure(let error):
+                print("Error importing file: \(error.localizedDescription)")
+            }
+        }
+    }
+
+    private func setupObjectCapture() {
+        if ObjectCaptureSession.isSupported {
+            do {
+                session = try ObjectCaptureSession()
+            } catch {
+                ocError = "Failed to create capture session:\n\(error.localizedDescription)"
+            }
+        } else {
+            ocError = "Object Capture is not supported on this device."
         }
     }
 }
